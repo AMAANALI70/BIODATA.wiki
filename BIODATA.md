@@ -1,6 +1,6 @@
 |Sl.No|Content|INFO|
 |-----|-------|----|
-|01|IMAGE|blob:https://web.whatsapp.com/6687ac13-905a-4d71-b320-d186683456eb|
+|01|IMAGE|
 |02|NAME|AMAANALI DODDAMANI|
 |03|ADDRESS|105/32 MANOJ TULSIVIHAR GOPANKOPPA EXTENSION HUBLI|
 |04|EMAIL ID |01fe23bci091@kletech.ac.in|
